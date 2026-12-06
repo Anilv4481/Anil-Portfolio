@@ -17,10 +17,10 @@ export const profile = {
   intro:
     'A passionate Full-Stack Developer building modern web platforms with MERN, Next.js, Laravel and AI Integration — crafting seamless user experiences from front-end to back-end.',
   location: 'India',
-  email: 'hARIJANANIL@gmail.com',
+  email: 'anilv4481@gmail.com',
   links: {
-    linkedin: 'https://www.linkedin.com/in/anil-harijan/',
-    github: 'https://github.com/AnilHarijan',
+    linkedin: 'https://www.linkedin.com/in/anil2240/',
+    github: 'https://github.com/Anilv4481',
   },
   resumePdf: '/assets/Anil_Harijan_Resume.pdf',
   portrait: {
@@ -33,31 +33,39 @@ export const profile = {
 
 export const education = [
   {
-    school: 'Aditya Engineering College',
-    place: 'Surampalem',
-    degree: 'Bachelor of Technology — Computer Science & Engineering',
-    period: 'October 2023 – Present',
-    score: 'CGPA 9.10',
+    school: 'Veer Narmad South Gujarat University (VNSGU)', // Tumhari college/university
+    place: 'Surat, Gujarat',
+    degree: 'Bachelor of Computer Applications (BCA)',
+    period: '2016 – 2020', // Apna exact graduation year daal dena
+    score: 'CGPA / Percentage 56.3%', // Apna score daal dena (ya ye line hata sakte ho)
   },
   {
-    school: 'Sri Chaitanya Junior College',
-    place: 'Kakinada',
-    degree: 'BIEAP — MPC',
-    period: 'June 2021 – May 2023',
-    score: 'Score 925/1000',
+    school: 'Gaurav Madhyamik Hindi Vidyalaya', // Yahan apne 12th ke school ka naam likho
+    place: 'Surat, Gujarat',
+    degree: 'Higher Secondary (Class XII)', // Stream likh sakte ho jaise Commerce / Science
+    period: '2015 – 2016', // Passing year update kar lena
+    score: 'Percentage 49%', // Apna 12th ka percentage daal dena
+  },
+  // Agar 10th (SSC) bhi add karna ho toh ye third object bhi rakh sakte ho:
+  {
+    school: 'Gaurav Prathmik Hindi Vidyalaya',
+    place: 'Surat, Gujarat',
+    degree: 'Secondary School Certificate (Class X)',
+    period: '2012 – 2013',
+    score: 'Percentage 58%',
   },
 ];
 
 export const experience = [
   {
-    company: 'Technical Hub Pvt Ltd',
-    role: 'Trainee',
-    place: 'Surampalem, AP',
-    period: 'May 2025 – June 2026',
+    company: 'Dental Laboratory Management System (Academic Industry Project)',
+    role: 'Full-Stack Web Developer (Intern)',
+    place: 'Surat, Gujarat',
+    period: '6th Semester • BCA Final Year Project',
     points: [
-      'Completed one year of intensive Full-Stack Development (FSD) training covering frontend, backend, database integration, and deployment workflows.',
-      'Developed responsive and functional web applications by implementing user interfaces, server-side logic, and database connectivity.',
-      'Deployed and managed web applications while applying version control, debugging, and end-to-end development practices.',
+      'Architected and developed a dual-module web application using PHP and MySQL to streamline service workflows for both laboratory staff and end users.',
+      'Built dedicated management tools for dental laboratory equipment technicians to track orders, manage equipment logs, and handle service requests efficiently.',
+      'Implemented accessible, user-friendly interfaces across client and staff portals to improve day-to-day operational speed and reduce manual tracking errors.',
     ],
   },
 ];
@@ -518,43 +526,97 @@ export const topPicks: TopPick[] = [
 /** Slides for the "▶ Play Intro" cinematic sequence. */
 export type IntroSlide = { kicker: string; title: string; lines: string[]; chips?: string[] };
 
+// export const introSlides: IntroSlide[] = [
+//   {
+//     kicker: 'Education',
+//     title: 'B.Tech · CSE',
+//     lines: ['Aditya Engineering College, Surampalem', 'October 2023 – Present'],
+//     chips: ['CGPA 9.10'],
+//   },
+//   {
+//     kicker: 'Skills',
+//     title: 'MERN first.',
+//     lines: ['JavaScript, TypeScript, PHP · React, Next.js, Laravel, Node.js', 'MongoDB, MySQL, PostgreSQL · Docker, REST, JWT'],
+//     chips: ['JavaScript', 'React', 'Next.js', 'Laravel', 'Node.js', 'MongoDB'],
+//   },
+//   {
+//     kicker: 'Training',
+//     title: 'The Training Arc',
+//     lines: ['One year of intensive Full‑Stack Development training', 'Trainee · Technical Hub Pvt Ltd · May 2025 – June 2026', 'Frontend · Backend · Databases · Deployment'],
+//   },
+//   {
+//     kicker: 'Projects',
+//     title: 'Three Originals',
+//     lines: ['PolicyGuard AI — 500+ documents, 92% accuracy', 'Payment Gateway — 1,000+ transactions, 99.8% uptime', 'Multi-Tenant SaaS — 50+ tenants, zero unauthorized access'],
+//   },
+//   {
+//     kicker: 'Achievements',
+//     title: 'Top Moments',
+//     lines: ['Tech Fellow — AlgoUniversity', 'Semi-Finalist — Flipkart GRiD 7.0', 'CSE Branch Topper — 9.24 SGPA'],
+//   },
+//   {
+//     kicker: 'Certified',
+//     title: `${13} Certifications`,
+//     lines: ['AWS · MongoDB · Oracle · GitHub · Pearson', 'NPTEL · Cisco · Udemy'],
+//   },
+//   {
+//     kicker: 'Current mission',
+//     title: 'Now exploring',
+//     lines: ['System Design · Cloud Computing · AI Integration at Scale'],
+//   },
+// ];
 export const introSlides: IntroSlide[] = [
   {
     kicker: 'Education',
-    title: 'B.Tech · CSE',
-    lines: ['Aditya Engineering College, Surampalem', 'October 2023 – Present'],
-    chips: ['CGPA 9.10'],
+    title: 'BCA · Computer Applications',
+    lines: ['Veer Narmad South Gujarat University (VNSGU)', 'Surat, Gujarat'],
+    chips: ['Computer Applications'], // Chaaho toh yahan apna CGPA ya graduation year daal dena
   },
   {
     kicker: 'Skills',
-    title: 'MERN first.',
-    lines: ['JavaScript, TypeScript, PHP · React, Next.js, Laravel, Node.js', 'MongoDB, MySQL, PostgreSQL · Docker, REST, JWT'],
-    chips: ['JavaScript', 'React', 'Next.js', 'Laravel', 'Node.js', 'MongoDB'],
+    title: 'Full-Stack & Cloud.',
+    lines: [
+      'JavaScript, TypeScript, Python, Go, PHP · React, Next.js, Node.js, Flask',
+      'PostgreSQL, MySQL, SQLite, Supabase · Docker, Nginx, Linux VPS',
+    ],
+    chips: ['JavaScript', 'TypeScript', 'React', 'Next.js', 'Node.js', 'Python', 'PostgreSQL'],
   },
   {
-    kicker: 'Training',
-    title: 'The Training Arc',
-    lines: ['One year of intensive Full‑Stack Development training', 'Trainee · Technical Hub Pvt Ltd · May 2025 – June 2026', 'Frontend · Backend · Databases · Deployment'],
+    kicker: 'Experience',
+    title: 'Project & Dev Arc',
+    lines: [
+      'Dental Laboratory Management System · Full-Stack Web Developer (Intern)',
+      'Dual-module PHP & MySQL portal for lab staff, technicians & clients',
+      'End-to-End Frontend · Backend · Linux VPS Deployment',
+    ],
   },
   {
     kicker: 'Projects',
     title: 'Three Originals',
-    lines: ['PolicyGuard AI — 500+ documents, 92% accuracy', 'Payment Gateway — 1,000+ transactions, 99.8% uptime', 'Multi-Tenant SaaS — 50+ tenants, zero unauthorized access'],
+    lines: [
+      'MeghaStream — Async Telegram bot & token verification on PostgreSQL',
+      'PaytmService — Multi-tenant UPI gateway with strict state machine',
+      'Honeybox — Cloud storage & JWT chunked media streaming backend',
+    ],
   },
   {
-    kicker: 'Achievements',
-    title: 'Top Moments',
-    lines: ['Tech Fellow — AlgoUniversity', 'Semi-Finalist — Flipkart GRiD 7.0', 'CSE Branch Topper — 9.24 SGPA'],
+    kicker: 'Strengths',
+    title: 'Core Highlights',
+    lines: [
+      'Production VPS Deployment — Nginx, PM2, Docker & SSL',
+      'Multi-Tenant Backend Architecture & Webhook Automation',
+      'Responsive UI Engineering with React, Next.js & Tailwind CSS',
+    ],
   },
   {
     kicker: 'Certified',
-    title: `${13} Certifications`,
-    lines: ['AWS · MongoDB · Oracle · GitHub · Pearson', 'NPTEL · Cisco · Udemy'],
+    title: 'Certifications & Badges',
+    lines: ['Platzi · Academlo · Full-Stack Web Development', 'JavaScript · React.js · Backend APIs'],
   },
   {
     kicker: 'Current mission',
-    title: 'Now exploring',
-    lines: ['System Design · Cloud Computing · AI Integration at Scale'],
+    title: 'Now building',
+    lines: ['Scalable SaaS Systems · Cloud Infrastructure · High-Performance Web Apps'],
   },
 ];
 
